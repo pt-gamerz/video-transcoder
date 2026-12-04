@@ -1,4 +1,4 @@
-# Skillify video transcoder
+# Video transcoder
 
 This repository contains the GitHub Actions worker used by Skillify to convert uploaded course videos into adaptive HLS streams. **This is the repository that must run transcoding jobs**; the separate `skillify-video-generation` repository is for marketing-content automation.
 
